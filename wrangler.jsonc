@@ -12,9 +12,6 @@
 		"binding": "ASSETS",
 		"not_found_handling": "none",
 	},
-	"images": {
-		"binding": "IMAGES",
-	},
 	"services": [
 		{
 			"binding": "WORKER_SELF_REFERENCE",
@@ -75,24 +72,13 @@
 		"traces": { "enabled": false },
 	},
 	"upload_source_maps": true,
-	"send_email": [
-		{
-			"name": "EMAIL",
-			"remote": true,
-		},
-	],
 	"ai": { "binding": "AI", "remote": true },
 	"d1_databases": [
 		{
 			"binding": "DB",
 			"database_name": "mailflare",
+			"database_id": "a687cdb3-9d76-44fb-a7df-fec2202b8ccb",
 			"migrations_dir": "drizzle/migrations",
-		},
-	],
-	"r2_buckets": [
-		{
-			"binding": "BUCKET",
-			"bucket_name": "mailflare-raw",
 		},
 	],
 	"queues": {
